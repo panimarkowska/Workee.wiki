@@ -1,1 +1,1 @@
-![](https://image.ibb.co/gajZ1k/Workee_Logo.png)
+![](https://image.ibb.co/g1Eyu5/Workee_Logo_Small.png)
